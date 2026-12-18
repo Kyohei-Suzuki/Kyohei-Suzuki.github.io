@@ -2,6 +2,7 @@
 layout: archive
 title: "略歴"
 permalink: /cv-jp/
+lang: ja
 author_profile: true
 ---
 
@@ -18,7 +19,7 @@ author_profile: true
 
 ## 受賞
 ---
-<ol reversed start="6">
+<ol reversed>
   <li>2024年12月19日: 令和5年度　信号処理若手奨励賞</li>
   <li>2024年3月21日: 第39回電気通信普及財団賞（テレコムシステム技術学生賞）</li>
   <li>2024年2月29日: IEEE SPS Japan Student Journal Paper Award</li>

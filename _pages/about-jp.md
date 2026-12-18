@@ -1,5 +1,6 @@
 ---
 permalink: /about-jp/
+lang: ja
 title: ""
 author_profile: true
 ---
