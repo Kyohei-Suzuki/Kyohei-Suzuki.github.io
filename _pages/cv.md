@@ -22,13 +22,14 @@ Kyohei Suzuki (Member, IEEE) received the B.E., M.E., and Ph.D. degrees in elect
 
 ## Awards
 ---
+<ol reversed start="6">
 1. Dec. 19, 2024: 令和5年度　信号処理若手奨励賞
 2. Mar. 21, 2024: 第39回電気通信普及財団賞（テレコムシステム技術学生賞）
 3. Feb. 29, 2024: IEEE SPS Japan Student Journal Paper Award
 4. Aug. 7, 2023: 令和4年度　信号処理研究会賞
 5. Jun. 2022: Exemption from JASSO scholarship refund for excellent student
 6. Mar. 2020: Best Undergraduate Research Award in Dept. Electronics and Electrical Engineering, Keio Univ.
-
+</oi>
 
 ## Work Experience
 ---

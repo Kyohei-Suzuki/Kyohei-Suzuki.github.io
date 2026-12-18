@@ -53,7 +53,8 @@ Link to [T2R2](https://t2r2.star.titech.ac.jp/cgi-bin/researcherinfo.cgi?q_resea
 </ol>
 
 ## Non-Peer-Reviewed Articles
-<ol reversed start="8">
+<ol reversed start="9">
+<li><b>K. Suzuki</b> and M. Yukawa, “Subspace Clustering based on Continuous Relaxation of Projection onto Stiefel Manifold,” in <em>Proc. IEICE Signal Processing Symposium</em>, Hiroshima, Japan, 6 pages, Dec. 2026.</li>
 <li><b>K. Suzuki</b> and K. Slavakis, “Feature Selection in Reinforcement Learning via Projected Minimax Concave Penalty,” in <em>Proc. IEICE Signal Processing Symposium</em>, Ibaraki, Japan, 6 pages, Nov. 2025.</li>
 <li><b>K. Suzuki</b> and M. Yukawa, “On the Proximity Operator of the Lower-semicontinuous 1-weakly-convex Envelope of a Marginal Function,” in <em>Proc. IEICE Signal Processing Symposium</em>, Ibaraki, Japan, 6 pages, Nov. 2025.</li>
 <li><b>K. Suzuki</b> and M. Yukawa, “Bias Reduction for Feature Grouping Based on a Limit of Moreau-Enhanced OSCAR Regularizer,” in <em>Proc. IEICE Signal Processing Symposium</em>, Sapporo, Japan, 6 pages, Dec. 2024.</li>
