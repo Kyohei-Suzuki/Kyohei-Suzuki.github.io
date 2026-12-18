@@ -15,9 +15,9 @@ Link to [T2R2](https://t2r2.star.titech.ac.jp/cgi-bin/researcherinfo.cgi?q_resea
 <ol reversed>
   <li> <b>K. Suzuki</b> and M. Yukawa, “Continuous Relaxation of Nonconvex Projection onto Stiefel Manifold: Application to Subspace Clustering”, submitted.</li>
   <li> <b>K. Suzuki</b> and K. Slavakis, “Non-Convex Sparse Reinforcement Learning via Non-Monotone Inclusions,” <a href="https://arxiv.org/abs/2607.04990">arXiv:2607.04990</a>, 2026.</li>
-  <!-- <li> <b>K. Suzuki</b>, Y. Shoji, K. Kume, R. L. G. Cavalcante, and M. Yukawa, in revision.</li> -->
-  <!-- <li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-L1 Shrinkage Operator --- Part II: Theoretical Analysis”, submitted for publication.</li>
-  <li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-L1 Shrinkage Operator --- Part II: Theoretical Analysis”, submitted for publication.</li> -->
+  {% comment %}<li> <b>K. Suzuki</b>, Y. Shoji, K. Kume, R. L. G. Cavalcante, and M. Yukawa, in revision.</li>{% endcomment %}
+  {% comment %}<li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-L1 Shrinkage Operator --- Part II: Theoretical Analysis”, submitted for publication.</li>
+  <li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-L1 Shrinkage Operator --- Part II: Theoretical Analysis”, submitted for publication.</li>{% endcomment %}
   <li>K. Haishima, <b>K. Suzuki</b>, and K. Slavakis, “External Division of Two Bregman Proximity Operators for Poisson Inverse Problems,” <a href="https://arxiv.org/abs/2602.11482">arXiv:2602.11482</a>, 2026.</li>
 </ol>
 
