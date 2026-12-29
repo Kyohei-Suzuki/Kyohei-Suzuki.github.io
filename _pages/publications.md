@@ -13,7 +13,7 @@ Link to [T2R2](https://t2r2.star.titech.ac.jp/cgi-bin/researcherinfo.cgi?q_resea
 
 ## Preprint/Submitted
 <ol reversed>
-  <li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-ℓ₁ Shrinkage Operator: Algorithmic Computation, Theoretical Analysis, and Simulation Studies”,<a href="https://arxiv.org/abs/2612.44867">arXiv:2612.44867</a>, 2026.</li>
+  <li> T. Okuda, <b>K. Suzuki</b>, and M. Yukawa, “Continuous Relaxation of Trimmed-ℓ₁ Shrinkage Operator: Algorithmic Computation, Theoretical Analysis, and Simulation Studies”, <a href="https://arxiv.org/abs/2612.44867">arXiv:2612.44867</a>, 2026.</li>
   <li> <b>K. Suzuki</b> and M. Yukawa, “Continuous Relaxation of Nonconvex Projection onto Stiefel Manifold: Application to Subspace Clustering”, submitted.</li>
   <li> <b>K. Suzuki</b> and K. Slavakis, “Non-Convex Sparse Reinforcement Learning via Non-Monotone Inclusions,” <a href="https://arxiv.org/abs/2607.04990">arXiv:2607.04990</a>, 2026.</li>
   <li> <b>K. Suzuki</b>, Y. Shoji, K. Kume, R. L. G. Cavalcante, and M. Yukawa, in revision.</li>
